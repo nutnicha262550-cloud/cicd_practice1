@@ -39,7 +39,7 @@ const places = [
     description:
       'ชมภาพจิตรกรรมฝาผนัง "ปู่ม่านย่าม่าน" กระซิบรักบันลือโลก และพระอุโบสถจตุรมุขสุดงดงามกลางเมืองน่าน',
     image:
-      'https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?auto=format&fit=crop&w=1200&h=750&fit=crop&q=80'
+      'https://tse4.mm.bing.net/th/id/OIP.lEb0ZeAnEXJpe0FN0wPgYgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'
   },
   {
     id: 2,
@@ -49,7 +49,7 @@ const places = [
     description:
       'จุดชมทะเลหมอก พระอาทิตย์ขึ้น-ตก และดูดาวตอนกลางคืนแบบพาโนรามาที่อุทยานแห่งชาติศรีน่าน',
     image:
-      'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&h=750&fit=crop&q=80'
+      'https://my.kapook.com/r/1200/630/imagescontent/fb_img/952/s_135547_5558.jpg'
   },
   {
     id: 3,
@@ -59,7 +59,7 @@ const places = [
     description:
       'แวะชมบ่อเกลือสินเธาว์บนภูเขาแห่งเดียวในโลก สัมผัสอากาศเย็นสบายและวิวหมู่บ้านกลางหุบเขา',
     image:
-      'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&h=750&fit=crop&q=80'
+      'https://tse4.mm.bing.net/th/id/OIP.xK-_a7DqGyF8RC5LKFa4jQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'
   }
 ]
 </script>
