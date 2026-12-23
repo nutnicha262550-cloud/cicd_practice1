@@ -135,7 +135,7 @@ h1 {
 /* การ์ดแต่ละสถานที่ */
 .place-card {
   display: flex;
-  flex-direction: column;
+  flex-direction: column; 
   height: 100%;
   background: #ffffff;
   border-radius: 24px;

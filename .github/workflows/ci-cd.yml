@@ -42,6 +42,7 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+        
   docker:
     needs: ci
     if: github.event_name == 'push'
