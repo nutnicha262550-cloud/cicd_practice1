@@ -59,7 +59,7 @@ const places = [
     description:
       'แวะชมบ่อเกลือสินเธาว์บนภูเขาแห่งเดียวในโลก สัมผัสอากาศเย็นสบายและวิวหมู่บ้านกลางหุบเขา',
     image:
-      'https://tse4.mm.bing.net/th/id/OIP.xK-_a7DqGyF8RC5LKFa4jQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'
+      'https://tse4.mm.bing.net/th/id/OIP.xK-_a7DqGyF8RC5LKFa4jQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3in'
   }
 ]
 </script>
